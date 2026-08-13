@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="violet">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>استوديو المنتجات الرقمية الذكية وحزم الذكاء الاصطناعي | Smart Digital Product Studio</title>
+  <meta name="description" content="منصة تفاعلية متكاملة لإطلاق وبيع حزم الذكاء الاصطناعي وبوابات العملاء والمنتجات الرقمية عالية القيمة.">
+  
+  <!-- Google Fonts: Cairo & Outfit -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&family=Outfit:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Bootstrap Icons CDN -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ==================== Navbar ==================== -->
+  <header style="padding-top: 15px;">
+    <nav class="navbar glass-panel">
+      <a href="#" class="brand-logo">
+        <div class="brand-icon"><i class="bi bi-robot"></i></div>
+        <span class="brand-title">استوديو المنتجات الرقمية</span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#catalog" class="nav-link active" data-ar="المنتجات الرقمية" data-en="Digital Assets">المنتجات الرقمية</a></li>
+        <li><a href="#ai-studio" class="nav-link" data-ar="مختبر الأوامر" data-en="Prompt Studio">مختبر الأوامر</a></li>
+        <li><a href="#roi-calculator" class="nav-link" data-ar="حاسبة الأرباح" data-en="ROI Calculator">حاسبة الأرباح</a></li>
+        <li><a href="#license-vault" class="nav-link" data-ar="بوابة التفعيل" data-en="License Vault">بوابة التفعيل</a></li>
+      </ul>
+
+      <div class="nav-controls">
+        <!-- Cart Button -->
+        <div class="cart-btn-wrapper">
+          <button id="btnOpenCart" class="btn btn-outline btn-sm" title="سلة الشراء">
+            <i class="bi bi-cart3"></i> <span data-ar="السلة" data-en="Cart">السلة</span>
+          </button>
+          <span id="cartCountBadge" class="cart-count-badge">0</span>
+        </div>
+
+        <!-- Customizer -->
+        <button id="btnOpenCustomizer" class="btn btn-outline btn-sm" title="تخصيص القالب">
+          <i class="bi bi-sliders"></i> <span data-ar="تخصيص" data-en="Customize">تخصيص</span>
+        </button>
+
+        <!-- Language Toggle -->
+        <button id="langToggleBtn" class="btn btn-outline btn-sm">
+          <i class="bi bi-globe"></i> English
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ==================== Hero Section ==================== -->
+  <section class="hero">
+    <div class="hero-content">
+      <div class="hero-badges">
+        <span class="badge badge-unique" data-ar="🔥 منافسة منخفضة جداً" data-en="🔥 Ultra-Low Competition">🔥 منافسة منخفضة جداً</span>
+        <span class="badge badge-hot" data-ar="⚡ جاهز للبيع الفوري" data-en="⚡ Ready to Sell">⚡ جاهز للبيع الفوري</span>
+        <span class="badge badge-new" data-ar="🌐 دعم الكامل للعربية والإنجليزي" data-en="🌐 Full AR/EN Support">🌐 دعم الكامل للعربية والإنجليزي</span>
+      </div>
+
+      <h1 class="hero-title">
+        <span data-ar="استوديو المنتجات الرقمية" data-en="Interactive AI & Digital">استوديو المنتجات الرقمية</span><br>
+        <span class="gradient-text" data-ar="وحزم الذكاء الاصطناعي التفاعلية" data-en="Product Asset Studio">وحزم الذكاء الاصطناعي التفاعلية</span>
+      </h1>
+
+      <p class="hero-desc" data-ar="امتلك المنصة الأولى لإطلاق وبيع المنتجات الرقمية وأدوات الويب التفاعلية بدلاً من القوالب التقليدية. تتضمن مختبر أوامر متعدد النماذج، حاسبة أرباح ورسوم بيانية، وبوابة تفعيل تراخيص." data-en="The #1 white-label interactive studio template for launching & selling high-margin digital product assets, AI prompt matrices, and client delivery hubs.">
+        امتلك المنصة الأولى لإطلاق وبيع المنتجات الرقمية وأدوات الويب التفاعلية بدلاً من القوالب التقليدية. تتضمن مختبر أوامر متعدد النماذج، حاسبة أرباح ورسوم بيانية، وبوابة تفعيل تراخيص.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#catalog" class="btn btn-primary">
+          <i class="bi bi-rocket-takeoff-fill"></i> <span data-ar="استكشف المنتجات الرقمية" data-en="Explore Digital Assets">استكشف المنتجات الرقمية</span>
+        </a>
+        <a href="#ai-studio" class="btn btn-outline">
+          <i class="bi bi-cpu-fill"></i> <span data-ar="تجربة مختبر الأوامر" data-en="Try Prompt Lab">تجربة مختبر الأوامر</span>
+        </a>
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat-item">
+          <h4>250+</h4>
+          <p data-ar="أمر ذكاء اصطناعي تفاعلي" data-en="Interactive AI Prompts">أمر ذكاء اصطناعي تفاعلي</p>
+        </div>
+        <div class="stat-item">
+          <h4>100%</h4>
+          <p data-ar="رخصة استخدام وتخصيص" data-en="White-Label Reselling">رخصة استخدام وتخصيص</p>
+        </div>
+        <div class="stat-item">
+          <h4>$0</h4>
+          <p data-ar="تكاليف استضافة شهرية" data-en="Monthly Server Fees">تكاليف استضافة شهرية</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-preview-card glass-panel">
+      <img src="assets/hero_banner.jpg" alt="Digital Product Studio Hero" class="hero-preview-img" onerror="this.src='https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=800&q=80'">
+      
+      <div class="floating-widget">
+        <div style="width: 42px; height: 42px; background: rgba(16,185,129,0.2); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--accent-emerald);">
+          <i class="bi bi-lightning-charge-fill" style="font-size: 1.2rem;"></i>
+        </div>
+        <div>
+          <h5 style="font-size: 0.95rem; color: #fff;" data-ar="مُعدل التحويل مرتفع" data-en="High Conversion Engine">مُعدل التحويل مرتفع</h5>
+          <p style="font-size: 0.8rem; color: var(--text-muted);" data-ar="عائد استثمار متوقع 350%+" data-en="Expected 350%+ ROI">عائد استثمار متوقع 350%+</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== Catalog Section ==================== -->
+  <section id="catalog" class="section-container">
+    <div class="section-header">
+      <h2 class="section-title" data-ar="معرض المنتجات الرقمية والترخيص" data-en="Digital Product Asset Catalog">معرض المنتجات الرقمية والترخيص</h2>
+      <p class="section-subtitle" data-ar="منتجات رقمية جاهزة لإعادة البيع، مجهزة بأحدث أدوات تفاعلية وكود مصدر نظيف." data-en="High-margin digital product kits engineered for instant launch and maximum uniqueness.">
+        منتجات رقمية جاهزة لإعادة البيع، مجهزة بأحدث أدوات تفاعلية وكود مصدر نظيف.
+      </p>
+    </div>
+
+    <!-- Catalog Toolbar: Search & Filter Tabs -->
+    <div class="catalog-toolbar">
+      <div class="search-box">
+        <i class="bi bi-search"></i>
+        <input type="text" id="searchInput" class="form-input" placeholder="ابحث عن منتج رقمي أو أمر..." data-ar-placeholder="ابحث عن منتج رقمي أو أمر..." data-en-placeholder="Search digital assets or prompts...">
+      </div>
+      <div id="filterTabsContainer" class="filter-tabs"></div>
+    </div>
+
+    <!-- Product Grid -->
+    <div id="catalogGrid" class="products-grid"></div>
+  </section>
+
+  <!-- ==================== Interactive AI Prompt Studio ==================== -->
+  <section id="ai-studio" class="section-container">
+    <div class="section-header">
+      <span class="badge badge-unique" style="margin-bottom: 10px;" data-ar="⚡ أداة تفاعلية حصرية" data-en="⚡ Exclusive Interactive Tool">⚡ أداة تفاعلية حصرية</span>
+      <h2 class="section-title" data-ar="مختبر هندسة الأوامر ومقارنة النماذج (Prompt Lab)" data-en="AI Prompt Studio & Model Comparator">مختبر هندسة الأوامر ومقارنة النماذج (Prompt Lab)</h2>
+      <p class="section-subtitle" data-ar="قارن النتائج بين GPT-4o, Claude 3.5 Sonnet & Gemini 1.5 Pro في الوقت الفعلي مع محرك تحسين الأوامر بنقرة واحدة." data-en="Compare response outputs between GPT-4o, Claude 3.5 & Gemini in real-time with one-click prompt optimization.">
+        قارن النتائج بين GPT-4o, Claude 3.5 Sonnet & Gemini 1.5 Pro في الوقت الفعلي مع محرك تحسين الأوامر بنقرة واحدة.
+      </p>
+    </div>
+
+    <div class="studio-layout">
+      <!-- Left Column: Controls & Dynamic Inputs -->
+      <div>
+        <!-- Model Switcher Tabs -->
+        <div class="model-selector-tabs">
+          <button class="model-tab-btn active" data-model="gpt4o">
+            <i class="bi bi-robot"></i> GPT-4o
+          </button>
+          <button class="model-tab-btn" data-model="claude">
+            <i class="bi bi-sparkles"></i> Claude 3.5
+          </button>
+          <button class="model-tab-btn" data-model="gemini">
+            <i class="bi bi-cpu"></i> Gemini 1.5
+          </button>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" data-ar="اختر نوع مهمة الذكاء الاصطناعي:" data-en="Select AI Task Blueprint:">اختر نوع مهمة الذكاء الاصطناعي:</label>
+          <select id="promptTemplateSelect" class="form-select"></select>
+        </div>
+
+        <div id="promptFieldsContainer"></div>
+
+        <!-- Optional Gemini API Key Drawer -->
+        <div style="margin-top: 15px;">
+          <button id="toggleApiKeyBtn" class="btn btn-outline btn-sm" style="width: 100%;">
+            <i class="bi bi-key"></i> <span data-ar="ربط مفتاح API المباشر (اختياري)" data-en="Connect Live API Key (Optional)">ربط مفتاح API المباشر (اختياري)</span>
+          </button>
+          <div id="apiKeyContainer" style="display: none; margin-top: 10px;">
+            <input type="password" id="userApiKeyInput" class="form-input" placeholder="أدخل Gemini API Key الخاص بك..." data-ar-placeholder="أدخل Gemini API Key..." data-en-placeholder="Enter Gemini API Key...">
+          </div>
+        </div>
+
+        <div style="display: flex; gap: 10px; margin-top: 25px; flex-wrap: wrap;">
+          <button id="btnSimulateAI" class="btn btn-primary">
+            <i class="bi bi-play-fill"></i> <span data-ar="توليد الاستجابة" data-en="Generate Response">توليد الاستجابة</span>
+          </button>
+          <button id="btnOptimizePrompt" class="btn btn-outline" style="border-color: var(--accent-emerald);">
+            <i class="bi bi-magic"></i> <span data-ar="تحسين الأمر" data-en="Optimize Prompt">تحسين الأمر</span>
+          </button>
+          <button id="btnExportPDF" class="btn btn-outline">
+            <i class="bi bi-file-earmark-pdf"></i> <span data-ar="تصدير PDF" data-en="Export PDF">تصدير PDF</span>
+          </button>
+          <button id="btnExportJSON" class="btn btn-outline">
+            <i class="bi bi-filetype-json"></i> <span data-ar="تصدير JSON" data-en="Export JSON">تصدير JSON</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Right Column: Live Compiled Output & Response -->
+      <div>
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
+          <h4 data-ar="📝 النص البرمجي للأمر (System Prompt)" data-en="📝 Compiled System Prompt">📝 النص البرمجي للأمر (System Prompt)</h4>
+          <button id="btnCopyPrompt" class="btn btn-outline btn-sm">
+            <i class="bi bi-clipboard"></i> <span data-ar="نسخ الأمر" data-en="Copy Prompt">نسخ الأمر</span>
+          </button>
+        </div>
+
+        <div id="compiledPromptOutput" class="compiler-output-box"></div>
+
+        <div class="metrics-bar">
+          <div><i class="bi bi-hash"></i> <span id="tokenCountDisplay">0 Tokens</span></div>
+          <div><i class="bi bi-currency-dollar"></i> <span id="costEstimateDisplay">< $0.0001</span></div>
+        </div>
+
+        <h4 style="margin: 20px 0 12px 0;" data-ar="🤖 محاكاة الاستجابة الناتجة:" data-en="🤖 AI Output Response:">🤖 محاكاة الاستجابة الناتجة:</h4>
+        <div id="simulatedAIOutput" class="compiler-output-box" style="background: rgba(15, 23, 42, 0.95); color: var(--text-main); min-height: 140px;">
+          <span style="color: var(--text-subtle)" data-ar="انقر على 'توليد الاستجابة' لعرض نتائج المحاكاة الحية..." data-en="Click 'Generate Response' to preview simulated output...">انقر على 'توليد الاستجابة' لعرض نتائج المحاكاة الحية...</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== ROI & Revenue Calculator ==================== -->
+  <section id="roi-calculator" class="section-container">
+    <div class="section-header">
+      <h2 class="section-title" data-ar="حاسبة العائد ورسم توقعات الإيرادات (ROI Studio)" data-en="Interactive Product ROI & Revenue Forecast">حاسبة العائد ورسم توقعات الإيرادات (ROI Studio)</h2>
+      <p class="section-subtitle" data-ar="شاهد توقعات الإيرادات والأرباح على مدار 12 شهراً مع مفتاح تبديل سيناريوهات النمو التفاعلية." data-en="Simulate monthly revenue, 12-month growth forecasts, and profit margins under different scenarios.">
+        شاهد توقعات الإيرادات والأرباح على مدار 12 شهراً مع مفتاح تبديل سيناريوهات النمو التفاعلية.
+      </p>
+    </div>
+
+    <div class="glass-panel calc-card">
+      <!-- Scenario Selector Pills -->
+      <div class="scenario-pills">
+        <button class="scenario-btn" data-scenario="conservative" data-ar="نمو محافظ (2% تحويل)" data-en="Conservative (2%)">نمو محافظ (2% تحويل)</button>
+        <button class="scenario-btn active" data-scenario="moderate" data-ar="نمو متوسط (3.5% تحويل)" data-en="Moderate (3.5%)">نمو متوسط (3.5% تحويل)</button>
+        <button class="scenario-btn" data-scenario="aggressive" data-ar="نمو هجومي (6% تحويل)" data-en="Aggressive (6%)">نمو هجومي (6% تحويل)</button>
+      </div>
+
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 40px;">
+        <div>
+          <!-- Slider 1: Price -->
+          <div class="slider-container">
+            <div class="slider-header">
+              <span data-ar="سعر المنتج الرقمي" data-en="Digital Product Price">سعر المنتج الرقمي</span>
+              <span id="valPrice" style="color: var(--primary);">199 SAR</span>
+            </div>
+            <input type="range" id="sliderPrice" min="20" max="1000" step="10" value="199" class="custom-range">
+          </div>
+
+          <!-- Slider 2: Monthly Sales Volume -->
+          <div class="slider-container">
+            <div class="slider-header">
+              <span data-ar="المبيعات المتوقعة شهرياً" data-en="Expected Monthly Sales">المبيعات المتوقعة شهرياً</span>
+              <span id="valSales" style="color: var(--secondary);">30 sales</span>
+            </div>
+            <input type="range" id="sliderSales" min="5" max="500" step="5" value="30" class="custom-range">
+          </div>
+
+          <!-- Slider 3: Conversion Rate -->
+          <div class="slider-container">
+            <div class="slider-header">
+              <span data-ar="نسبة تحويل الزوار (Conversion Rate)" data-en="Store Conversion Rate">نسبة تحويل الزوار (Conversion Rate)</span>
+              <span id="valConversion" style="color: var(--accent-cyan);">3.5%</span>
+            </div>
+            <input type="range" id="sliderConversion" min="0.5" max="10" step="0.5" value="3.5" class="custom-range">
+          </div>
+
+          <!-- Slider 4: Marketing Expense -->
+          <div class="slider-container">
+            <div class="slider-header">
+              <span data-ar="ميزانية التسويق والإعلانات" data-en="Marketing Budget">ميزانية التسويق والإعلانات</span>
+              <span id="valExpense" style="color: var(--accent-amber);">200 SAR</span>
+            </div>
+            <input type="range" id="sliderExpense" min="0" max="2000" step="50" value="200" class="custom-range">
+          </div>
+        </div>
+
+        <!-- Calculated Results Cards & Chart -->
+        <div>
+          <h4 style="margin-bottom: 15px; text-align: center;" data-ar="📊 الإيرادات والنمو التقديري لـ 12 شهراً" data-en="📊 12-Month Forecast Analytics">📊 الإيرادات والنمو التقديري لـ 12 شهراً</h4>
+          
+          <div class="chart-wrapper">
+            <svg id="roiGrowthChart" class="chart-svg" viewBox="0 0 500 200"></svg>
+          </div>
+
+          <div class="results-grid">
+            <div class="result-box">
+              <span style="font-size: 0.85rem; color: var(--text-muted);" data-ar="إجمالي الإيرادات" data-en="Gross Revenue">إجمالي الإيرادات</span>
+              <div id="resGrossRevenue" class="result-value">5,970 SAR</div>
+            </div>
+
+            <div class="result-box highlight">
+              <span style="font-size: 0.85rem; color: var(--text-muted);" data-ar="صافي الربح الشهري" data-en="Monthly Net Profit">صافي الربح الشهري</span>
+              <div id="resNetProfit" class="result-value" style="color: var(--accent-emerald);">5,770 SAR</div>
+            </div>
+
+            <div class="result-box highlight" style="grid-column: 1/-1;">
+              <span style="font-size: 0.85rem; color: var(--text-muted);" data-ar="عائد الاستثمار (ROI)" data-en="Return on Investment (ROI)">عائد الاستثمار (ROI)</span>
+              <div id="resROIPercentage" class="result-value" style="color: var(--primary); font-size: 2.4rem;">2,885%</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== License Vault & File Explorer ==================== -->
+  <section id="license-vault" class="section-container">
+    <div class="glass-panel vault-box">
+      <div style="width: 60px; height: 60px; background: rgba(99,102,241,0.2); border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; color: var(--primary); font-size: 1.8rem; margin-bottom: 15px;">
+        <i class="bi bi-key-fill"></i>
+      </div>
+      <h2 style="margin-bottom: 10px;" data-ar="بوابة تفعيل مفاتيح التراخيص والتسليم" data-en="License Vault & Asset Delivery Portal">بوابة تفعيل مفاتيح التراخيص والتسليم</h2>
+      <p style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 25px;" data-ar="محاكاة تجربة العميل عند شراء منتج رقمي وتفعيل مفتاح الترخيص الخاص به لفتح الملفات فوراً." data-en="Simulate the customer license verification & digital asset unlocking workflow.">
+        محاكاة تجربة العميل عند شراء منتج رقمي وتفعيل مفتاح الترخيص الخاص به لفتح الملفات فوراً.
+      </p>
+
+      <div style="display: flex; gap: 10px; max-width: 480px; margin: 0 auto;">
+        <input type="text" id="licenseKeyInput" value="PROMPT-OS-2026-X99" class="form-input" style="text-align: center; font-weight: 700; letter-spacing: 1px;">
+        <button id="btnVerifyLicense" class="btn btn-primary">
+          <i class="bi bi-shield-check"></i> <span data-ar="تفعيل" data-en="Verify">تفعيل</span>
+        </button>
+      </div>
+
+      <div id="vaultResultArea"></div>
+    </div>
+  </section>
+
+  <!-- ==================== Footer ==================== -->
+  <footer>
+    <div class="section-container" style="margin-bottom: 0;">
+      <p style="margin-bottom: 10px;" data-ar="جميع الحقوق محفوظة © 2026 - قالب استوديو المنتجات الرقمية الذكية" data-en="All Rights Reserved © 2026 - Smart Digital Product Studio Template">
+        جميع الحقوق محفوظة © 2026 - قالب استوديو المنتجات الرقمية الذكية
+      </p>
+      <p style="font-size: 0.8rem; color: var(--text-subtle);" data-ar="تم التطوير وفق أعلى معايير الويب الحديثة، جاهز للتشغيل والتعديل الفوري." data-en="Engineered for high conversion & instant white-label launch.">
+        تم التطوير وفق أعلى معايير الويب الحديثة، جاهز للتشغيل والتعديل الفوري.
+      </p>
+    </div>
+  </footer>
+
+  <!-- ==================== Modals ==================== -->
+  
+  <!-- Product Preview Modal -->
+  <div id="productPreviewModal" class="modal-backdrop">
+    <div class="modal-content glass-panel">
+      <button id="closeProductModal" class="modal-close"><i class="bi bi-x"></i></button>
+      <div id="productModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Cart & Checkout Modal -->
+  <div id="cartModal" class="modal-backdrop">
+    <div class="modal-content glass-panel">
+      <button id="closeCartModal" class="modal-close"><i class="bi bi-x"></i></button>
+      <h3 style="margin-bottom: 20px;" data-ar="🛒 سلة المبيعات والفاتورة التجريبية" data-en="🛒 Checkout & Order Invoice Studio">🛒 سلة المبيعات والفاتورة التجريبية</h3>
+      <div id="cartModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Customizer / White-Label Modal -->
+  <div id="customizerModal" class="modal-backdrop">
+    <div class="modal-content glass-panel">
+      <button id="closeCustomizerModal" class="modal-close"><i class="bi bi-x"></i></button>
+      <h3 style="margin-bottom: 15px;" data-ar="🎨 تخصيص القالب والهوية (White-Label)" data-en="🎨 White-Label Studio Configurator">🎨 تخصيص القالب والهوية (White-Label)</h3>
+      <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 20px;" data-ar="قم بتعديل بيانات المتجر، العملة، والألوان بدون كود:" data-en="Customize store title, currency, and color theme instantly:">
+        قم بتعديل بيانات المتجر، العملة، والألوان بدون كود:
+      </p>
+
+      <div class="form-group">
+        <label class="form-label" data-ar="اسم المتجر / الاستوديو:" data-en="Studio / Store Name:">اسم المتجر / الاستوديو:</label>
+        <input type="text" id="inputStudioTitle" class="form-input">
+      </div>
+
+      <div class="form-group">
+        <label class="form-label" data-ar="العملة الرسمية:" data-en="Default Currency:">العملة الرسمية:</label>
+        <select id="selectCurrency" class="form-select">
+          <option value="SAR">ريال سعودي (SAR)</option>
+          <option value="USD">دولار أمريكي (USD)</option>
+          <option value="AED">درهم إماراتي (AED)</option>
+          <option value="EUR">يورو (EUR)</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label" data-ar="ثيم الألوان المضيء:" data-en="Color Theme Palette:">ثيم الألوان المضيء:</label>
+        <div class="theme-swatches">
+          <button class="swatch-btn active" data-theme="violet" style="background: hsl(245, 85%, 65%);"></button>
+          <button class="swatch-btn" data-theme="emerald" style="background: hsl(160, 84%, 45%);"></button>
+          <button class="swatch-btn" data-theme="amber" style="background: hsl(38, 92%, 50%);"></button>
+          <button class="swatch-btn" data-theme="cyan" style="background: hsl(190, 95%, 48%);"></button>
+        </div>
+      </div>
+
+      <button id="btnSaveCustomizer" class="btn btn-primary" style="width: 100%; margin-top: 15px;">
+        <i class="bi bi-check2"></i> <span data-ar="حفظ التغيرات والتطبيق فوراً" data-en="Save & Apply Changes">حفظ التغيرات والتطبيق فوراً</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div id="toastContainer" class="toast-container"></div>
+
+  <!-- JavaScript Scripts -->
+  <script src="js/data.js"></script>
+  <script src="js/prompt-engine.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
